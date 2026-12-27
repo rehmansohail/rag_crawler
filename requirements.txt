@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+nltk
+openai
+pinecone
+streamlit
+python-dotenv
+psycopg[binary]
+rank_bm25
+cohere
